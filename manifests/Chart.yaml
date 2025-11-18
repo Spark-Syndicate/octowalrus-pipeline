@@ -1,0 +1,11 @@
+apiVersion: v2
+name: octowalrus_pipeline
+description: A fastapi service for octowalrus-pipeline by Spark Syndicate
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+sources:
+  - https://github.com/marcstreeter//octowalrus-pipeline/
+maintainers:
+  - name: Spark Syndicate
+    email: mstreeter@gmail.com 
